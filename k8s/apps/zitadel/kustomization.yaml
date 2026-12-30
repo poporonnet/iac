@@ -58,6 +58,9 @@ helmCharts:
             - secretName: wildcard-poporon-org-tls
               hosts:
                 - zitadel.poporon.org
+      # DBとロールは作成済みで、pg_hbaでクラスタからのpostgresロールを許可していないため無効化する
+      initJob:
+        enabled: false
       replicaCount: 1
       ingress:
         enabled: true
