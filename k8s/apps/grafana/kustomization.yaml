@@ -78,7 +78,7 @@ helmCharts:
             hosts:
               - grafana.poporon.org
 
-      replicas: 2
+      replicas: 1
 
       resources:
         requests:
